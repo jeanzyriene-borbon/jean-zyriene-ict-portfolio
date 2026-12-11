@@ -1,4 +1,4 @@
-# jean-zyriene-ict-portfolio
+# Jean Zyriene A. Borbon: ICT Portfolio
 BIT Computer Technology, CTU Main Campus. Target role: Junior IT Support Technician.
 
 ## Artifacts
